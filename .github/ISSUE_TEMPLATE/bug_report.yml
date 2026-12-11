@@ -1,39 +1,35 @@
 name: Bug report
-description: Create a report to help us improve Polyfrost. Include screenshots if possible.
+description: Create a report to help us improve Gala Client. Include screenshots or logs if possible.
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: Before raising an issue, please search for existing issues to avoid creating duplicates.
-  - type: input
-    attributes:
-      label: Original reporter/ticket ID
-      description: If you are rewording a ticket, put the original reporter(s) and ticket ID(s). If not, leave this blank.
-    validations:
-      required: false
   - type: dropdown
     attributes:
-      label: Project
-      description: Select the project this issue is related to.
+      label: Component
+      description: Select the part of Gala Client this issue is related to.
       multiple: true
       options:
-        - Core
-        - OneClient
-        - OneLauncher
+        - Gala Client Launcher
+        - Gala Client Mod (Java)
+        - Wardrobe & Cosmetics
+        - Free Server (Beacon Hosting)
+        - Updater / Installer
   - type: textarea
     attributes:
       label: Describe the bug
       description: A clear and concise description of what the bug is.
     validations:
-      required: false
+      required: true
   - type: textarea
     attributes:
       label: Steps to reproduce
       description: Steps to reproduce the behavior.
       placeholder: |
-        1. Go to '...'
-        2. Click on '...'
-        3. Scroll down to '...'
+        1. Open Gala Client
+        2. Go to '...'
+        3. Click on '...'
         4. See error
     validations:
       required: false
@@ -45,15 +41,15 @@ body:
       required: false
   - type: textarea
     attributes:
-      label: Operating System information
-      description: Information about your environment.
+      label: Operating System & Version
+      description: Information about your environment (OS, Gala Client version, Minecraft version).
       placeholder: |
-        macOS 13.4.2, git 1.4.0, etc.
+        macOS 15.x / Windows 11, Gala Client 0.70.x, Minecraft 26.2 Fabric
     validations:
       required: false
   - type: textarea
     attributes:
       label: Additional context
-      description: Add any other context about the problem here.
+      description: Add any other context, crash logs, or screenshots about the problem here.
     validations:
       required: false
