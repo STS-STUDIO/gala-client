@@ -4,7 +4,7 @@ labels: [enhancement]
 body:
   - type: markdown
     attributes:
-      value: Before raising an issue, please search existing issues and the [Gala Client Discord](https://discord.gg/breezemc) to avoid duplicates.
+      value: Before raising an issue, please search existing issues and the [Gala Client Discord](https://discord.gg/stsstudio) to avoid duplicates.
   - type: dropdown
     attributes:
       label: Component
